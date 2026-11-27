@@ -36,7 +36,7 @@ A Retrieval-Augmented Generation (RAG) application that allows users to ask ques
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone (https://github.com/Sparsh110497/youtube-multilingual-rag.git)
 cd youtube-multilingual-rag
 ```
 
